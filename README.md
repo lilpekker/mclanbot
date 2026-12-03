@@ -9,7 +9,11 @@ Saf JavaScript (ESM) ile yazılmıştır; TypeScript derleme adımı yoktur.
 - **Çalışma ortamı:** Node.js 20 veya üzeri
 - **Kütüphane:** discord.js v14
 - **Veritabanı:** SQLite (`better-sqlite3`)
+<<<<<<< HEAD
 - **Yapımcı:** lilpekker
+=======
+- **Yapımcı:** MrTadam / lilpekker
+>>>>>>> dfea983e2131c5946cf3ea89aba0f92fc57cc7fa
 
 ---
 
